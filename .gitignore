@@ -1,0 +1,33 @@
+# Artefacts du skill (contiennent vos chemins, votre travail en cours)
+.herdr/
+handoff.json
+reprise.json
+router.log
+*.log
+*.lock
+*.tmp
+*.handoff-tmp
+
+# Réglages et secrets personnels
+.claude/
+settings.json
+settings.local.json
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# Sources et captures brutes de la démo
+assets/raw/
+*.cast
+*.mp4
+*.webm
+
+# Système et éditeurs
+.DS_Store
+*.swp
+*~
+.idea/
+.vscode/
